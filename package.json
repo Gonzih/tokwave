@@ -1,0 +1,40 @@
+{
+  "name": "tokwave",
+  "version": "1.0.0",
+  "description": "Live token/s waveform visualizer for Claude Code — MCP server + hook",
+  "bin": {
+    "tokwave": "./dist/cli.js",
+    "tokwave-hook": "./dist/hook.js",
+    "tokwave-mcp": "./dist/mcp.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js",
+    "dev": "ts-node src/cli.ts",
+    "hook": "node dist/hook.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "claude",
+    "claude-code",
+    "mcp",
+    "token",
+    "waveform",
+    "visualization",
+    "anthropic"
+  ],
+  "author": "Gonzih",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "blessed": "^0.1.81",
+    "blessed-contrib": "^4.11.0"
+  },
+  "devDependencies": {
+    "@types/blessed": "^0.1.25",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2"
+  }
+}
